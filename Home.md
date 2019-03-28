@@ -76,5 +76,5 @@ Za pomocą dowolnego z dwóch języków (C++, Python) tworzymy program, który b
 Program uruchamiany jest za pomocą pliku turtle_move.launch, który tworzy nowe węzły – żółwia Zdzisia i obiekt sterujący, oraz dodaje wartości do serwera parametrów, używając komendy roslaunch lab1 turtle_move.launch. W naszym przypadku, żółw sterowany jest klawiszami: g (lewo), h (tył), j (prawo), y (przód). Następnie żółw jest sterowany za pomocą zdefiniowanych w tym pliku klawiszy. Dokładne działanie programu sterującego zawarte jest w komentarzach.
 
 ## Schemat węzłów:
-
+![](https://raw.githubusercontent.com/pw-eiti-anro-19l/anro-hanas_tuzimek/master/wezly.png)
 Węzeł „move” przesyła do węzła „Zdzisiu” wiadomości (typu Twist message).
