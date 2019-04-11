@@ -25,5 +25,11 @@ Jest to plik launch, który uruchamia robota z pliku Henio-robot.urdf poprzez ur
 Aby uruchomić systemy opisujące roboty należy w oknie terminala wprowadzić następujące polecenia:
 ### Henio-robot.urdf
     roslaunch lab2 display.urdf
+![](https://raw.githubusercontent.com/pw-eiti-anro-19l/anro-hanas_tuzimek/master/56618773_313088462694756_5007455035571830784_n(1).png)
 ### Henio-robot-still.urdf
     roslaunch lab2 dis.urdf
+![](https://raw.githubusercontent.com/pw-eiti-anro-19l/anro-hanas_tuzimek/master/56795643_2163847703697100_2645894845851238400_n.png)
+
+![](https://raw.githubusercontent.com/pw-eiti-anro-19l/anro-hanas_tuzimek/master/56456150_851510965192544_5667668191313133568_n.png)
+
+![](https://raw.githubusercontent.com/pw-eiti-anro-19l/anro-hanas_tuzimek/master/56588529_2099631373486375_8026989088164806656_n.png)
