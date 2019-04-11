@@ -37,3 +37,5 @@ W przypadku robota z nieruchomymi stawami, węzeł robot_state_publisher wysyła
 ![](https://raw.githubusercontent.com/pw-eiti-anro-19l/anro-hanas_tuzimek/master/56588529_2099631373486375_8026989088164806656_n.png)
 
 W przypadku robota z ruchomymi stawami, węzeł robot_state_publisher wysyła wiadomości typu tf_static (z informacjami o położeniach) do węzła rviz. Dodatkowo, występuje węzeł joint_state_publisher, odpowiedzialny za sterowanie węzłami. Wysyła on wiadomości typu joint_states (z informacją o węzłach) do robot_state_publisher.
+
+## Testy
