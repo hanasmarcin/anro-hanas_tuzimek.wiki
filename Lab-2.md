@@ -24,10 +24,6 @@ Jest to plik launch, który uruchamia robota z pliku Henio-robot.urdf poprzez ur
 ## Instrukcja uruchomienia systemu
 Aby uruchomić systemy opisujące roboty należy w oknie terminala wprowadzić następujące polecenia:
 ### Henio-robot.urdf
-'''
-roslaunch lab2 display.urdf
-'''
+    roslaunch lab2 display.urdf
 ### Henio-robot-still.urdf
-'''
-roslaunch lab2 dis.urdf
-'''
+    roslaunch lab2 dis.urdf
