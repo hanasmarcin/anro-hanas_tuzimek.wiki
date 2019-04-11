@@ -12,7 +12,10 @@ Oba pliki roslaunch uruchamiamy w oddzielnych konsolach. Pierwszy uruchamia RVIZ
 ### jsonToUrdf.py
 Ten skrypt napisany w pythonie służy do zamiany notacji D-H na reprezentacje, która będzie wykorzystywana w URDF - dla translacji jest to xyz, a dla rotacji - rpy. Najpierw z pliku parametrów w formacie json wczytywane są wartości notacji D-H, następnie, na podstawie wczytanych parametrów, dla każdego z trzech przekształceń, tworzone są odpowiednie macierze - dwie rotacji (dla kątów theta i alfa) oraz dwie translacji (przesunięcia wzdłuż osi x i z). Następnie są one przez siebie mnożone - otrzymujemy w ten sposób macierz przekształcenia jednorodnego. Następnie z niej, za pomocą odpowiednich komend, otrzymywane są parametry xyz i rpy, które następnie są zapisywane do pliku w formacie yaml.
 ### Henio-robot-still.urdf
+W tym pliku opisana jest budowa robota który nie porusza się, lecz położenie, rotacja i długość jego członów pobierana jest z pliku yaml. Opisany robot posiada 3 stopnie swobody oraz składa się z elementu bazowego, 2 członów i 2 złącz. Są one ze sobą połączone za pomocą 4 stawów.
 ### dis.launch
+Jest to plik launch, który uruchamia robota z pliku Henio-robot-still.urdf poprzez uruchomienie programu RVIZ oraz robot_state_publisher.
 ### Henio-robot.urdf
+W tym pliku opisana jest budowa robota którego człony mogą zmieniać położenie oraz rotację. Ustawianie członów odbywa się za pomocą joint_state_publisher dzięki czemu użytkownik może zadawać określoną pozycję końcówki. Opisany robot posiada 3 stopnie swobody oraz składa się z elementu bazowego, 2 członów i 2 złącz. Są one ze sobą połączone za pomocą 4 stawów.
 ### display.launch
 ### dh.json
