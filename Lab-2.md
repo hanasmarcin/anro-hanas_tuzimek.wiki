@@ -11,3 +11,8 @@ Oba pliki roslaunch uruchamiamy w oddzielnych konsolach. Pierwszy uruchamia RVIZ
 ## Opis plików źródłowych
 ### jsonToUrdf.py
 Ten skrypt napisany w pythonie służy do zamiany notacji D-H na reprezentacje, która będzie wykorzystywana w URDF - dla translacji jest to xyz, a dla rotacji - rpy. Najpierw z pliku parametrów w formacie json wczytywane są wartości notacji D-H, następnie, na podstawie wczytanych parametrów, dla każdego z trzech przekształceń, tworzone są odpowiednie macierze - dwie rotacji (dla kątów theta i alfa) oraz dwie translacji (przesunięcia wzdłuż osi x i z). Następnie są one przez siebie mnożone - otrzymujemy w ten sposób macierz przekształcenia jednorodnego. Następnie z niej, za pomocą odpowiednich komend, otrzymywane są parametry xyz i rpy, które następnie są zapisywane do pliku w formacie yaml.
+### Henio-robot-still.urdf
+### dis.launch
+### Henio-robot.urdf
+### display.launch
+### dh.json
