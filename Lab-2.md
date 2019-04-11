@@ -21,9 +21,13 @@ W tym pliku definiujemy tablicę D-H dla robota opisanego programem Henio-robot-
 W tym pliku opisana jest budowa robota którego człony mogą zmieniać położenie oraz rotację. Ustawianie członów odbywa się za pomocą joint_state_publisher dzięki czemu użytkownik może zadawać określoną pozycję końcówki. Opisany robot posiada 3 stopnie swobody oraz składa się z elementu bazowego, 2 członów i 2 złącz. Są one ze sobą połączone za pomocą 4 stawów.
 ### display.launch
 Jest to plik launch, który uruchamia robota z pliku Henio-robot.urdf poprzez uruchomienie programu RVIZ, robot_state_publisher oraz joint_state_publisher.
-## Instrukcja uruchomienia systemu:
-Aby uruchomić systemy opisujące roboty należy w oknie terminala wprowadzić następujące polecenia
+## Instrukcja uruchomienia systemu
+Aby uruchomić systemy opisujące roboty należy w oknie terminala wprowadzić następujące polecenia:
 ### Henio-robot.urdf
+'''
 roslaunch lab2 display.urdf
+'''
 ### Henio-robot-still.urdf
+'''
 roslaunch lab2 dis.urdf
+'''
