@@ -13,12 +13,12 @@ Węzeł został stworzony w języku Python. Jest on analogicznym do węzła NONK
 ## Instrukcja uruchomienia systemu
 Aby uruchomić systemy opisujące roboty należy w oknie terminala wprowadzić następujące polecenia:
 ### NONKDL_DKIN.py
-    roslaunch lab2 display.urdf
+    roslaunch lab2 display.launch
 ![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/kdl.png)
 ### KDL_DKIN.py
-    roslaunch lab2 displaykdl.urdf
-w osobnym terminalu
+    roslaunch lab2 displaykdl.launch
     python KDL_DKIN.py
+Drugie polecenie należy wywołać z osobnego terminala.
 ![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/kdl.png)
 
 ## Schematy połączeń węzłów
