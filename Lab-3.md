@@ -3,7 +3,7 @@
 Celem zadania było rozwinięcie systemu z poprzedniego laboratorium, rozszerzając istniejący już pakiet. Modyfikacja polegała na stworzeniu węzła NONKDL_DKIN, który będzie rozwiązywał prostą kinematykę manipulatora metodą analityczną bez użycia KDL oraz analogicznego węzła KDL_DKIN z użyciem KDL. Następnie należało przetestować rozbudowany system.
 ## Opis systemu
 ### NONKDL_DKIN
-Węzeł został stworzony w języku Python.Otrzymuje on położenie zadane stawów z węzła joint_state_publisher. Następnie rozwiązuje prostą kinematykę manipulatora metodą analityczną bez użycia KDL. Rezultat, czyli pozycje końcówki, publikuje na temacie n_k_axes, a następnie jest on wizualizowany w programie RVIZ.
+Węzeł został stworzony w języku Python. Otrzymuje on położenie zadane stawów z węzła joint_state_publisher. Następnie rozwiązuje prostą kinematykę manipulatora metodą analityczną bez użycia KDL. Rezultat, czyli pozycje końcówki, publikuje na temacie n_k_axes, a następnie jest on wizualizowany w programie RVIZ.
 #### SCHEMAT POŁĄCZEŃ
 
 ### KDL_DKIN
