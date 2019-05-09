@@ -28,17 +28,9 @@ Polecenia należy wywołać z osobnych terminali.
 
 ![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/kdl.png)
 
-## Schematy połączeń węzłów
-![](https://raw.githubusercontent.com/pw-eiti-anro-19l/anro-hanas_tuzimek/master/56456150_851510965192544_5667668191313133568_n.png)
-W przypadku robota z nieruchomymi stawami, węzeł robot_state_publisher wysyła wiadomości typu tf (z informacjami o położeniach) do węzła rviz.
-
-![](https://raw.githubusercontent.com/pw-eiti-anro-19l/anro-hanas_tuzimek/master/56588529_2099631373486375_8026989088164806656_n.png)
-
-W przypadku robota z ruchomymi stawami, węzeł robot_state_publisher wysyła wiadomości typu tf_static (z informacjami o położeniach) do węzła rviz. Dodatkowo, występuje węzeł joint_state_publisher, odpowiedzialny za sterowanie węzłami. Wysyła on wiadomości typu joint_states (z informacją o węzłach) do robot_state_publisher.
-
 ## Testy
-W celu sprawdzenia poprawności działania systemu Henio-robot po włączeniu go w programie RVIZ zadawaliśmy różne wartości odpowiednimi suwakami. Robot poprawnie zajmował pozycję z określonych przez nas zakresów ruchu w poszczególnych węzłach. W celu sprawdzenia poprawności osiągania zadanej pozycji sprawdzaliśmy pozycję poszczczególnych węzłach zapisywaną na wykresie poniżej, dzięki poleceniu rqt_plot.
+W celu sprawdzenia poprawności systemu przetestowaliśmy rozwiązanie w programie RVIZ, zestawiając działanie dwóch węzłów NONKDL_DKIN i KDL_DKIN z manipulatorem wizualizowanym na podstawie danych dostarczanych z robot_state_publisher. Sprawdziliśmy zgodność pozycji końcówki manipulatora z poszczególnymi węzłami, odczytując pozycje w programie RVIZ. System poprawnie odczytywał wartości z tableli D-H oraz robot poprawnie zajmował pozycję z określonych przez nas zakresów ruchu w poszczególnych węzłach. Zmiany ich wartości odbywały się poprzez zadawanie różnych wartości odpowiednimi suwakami. Podczas testów mogliśmy zaobserwować, że układy współrzędnych związane z końcówką były zgodne co do położenia i orientacji. Świadczy to o poprawnym działaniu tego systemu.
+
+W celu sprawdzenia poprawności osiągania zadanej pozycji sprawdzaliśmy pozycję poszczczególnych węzłach zapisywaną na wykresie poniżej, dzięki poleceniu rqt_plot.
 
 ![](https://raw.githubusercontent.com/pw-eiti-anro-19l/anro-hanas_tuzimek/master/polozenie1.png)
-
-Natomiast celu sprawdzenia poprawności działania systemu Henio-robot-still zmienialiśmy wartości w macierzy D-H, po włączeniu go w programie RVIZ mogliśmy zaobserwować, że robot w zależności od zadanych parametrów zmieniał poprawnie długości swoich członów oraz kąty w poszczególnych węzłach.
