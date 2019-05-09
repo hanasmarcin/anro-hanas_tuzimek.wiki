@@ -9,7 +9,7 @@ Węzeł został stworzony w języku Python. Otrzymuje on położenie zadane staw
 ### KDL_DKIN
 Węzeł został stworzony w języku Python. Jest on analogicznym do węzła NONKDL_DKIN, różnica polega na tym, że w tym wypadku kożystamy z KDL. Otrzymuje on położenie zadane stawów z węzła joint_state_publisher. Następnie rozwiązuje prostą kinematykę manipulatora z użycia KDL. Rezultat, czyli pozycje końcówki, publikuje na temacie k_axes, a następnie jest on wizualizowany w programie RVIZ.
 #### SCHEMAT POŁĄCZEŃ
-
+![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/kdlpol.png)
 ## Instrukcja uruchomienia systemu
 Aby uruchomić systemy opisujące roboty należy w oknie terminala wprowadzić następujące polecenia:
 ### Henio-robot.urdf
