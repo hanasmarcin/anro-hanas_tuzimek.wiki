@@ -7,7 +7,7 @@ Węzeł został stworzony w języku Python. Otrzymuje on położenie zadane staw
 #### SCHEMAT POŁĄCZEŃ
 
 ### KDL_DKIN
-Węzeł został stworzony w języku Python. Jest on analogicznym do węzła NONKDL_DKIN, różnica polega na tym, że w tym wypadku kożystamy z KDL. Otrzymuje on położenie zadane stawów z węzła joint_state_publisher. Następnie rozwiązuje prostą kinematykę manipulatora z użycia KDL. Rezultat, czyli pozycje końcówki, publikuje na temacie n_k_axes, a następnie jest on wizualizowany w programie RVIZ.
+Węzeł został stworzony w języku Python. Jest on analogicznym do węzła NONKDL_DKIN, różnica polega na tym, że w tym wypadku kożystamy z KDL. Otrzymuje on położenie zadane stawów z węzła joint_state_publisher. Następnie rozwiązuje prostą kinematykę manipulatora z użycia KDL. Rezultat, czyli pozycje końcówki, publikuje na temacie k_axes, a następnie jest on wizualizowany w programie RVIZ.
 #### SCHEMAT POŁĄCZEŃ
 
 ## Instrukcja uruchomienia systemu
