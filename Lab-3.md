@@ -16,6 +16,7 @@ Aby uruchomić systemy opisujące roboty należy w oknie terminala wprowadzić n
     roslaunch lab2 display.launch
 ![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/kdl.png)
 ### KDL_DKIN.py
+Polecenia należy wywołać z osobneych terminali.
     roslaunch lab2 displaykdl.launch
     python KDL_DKIN.py
 Drugie polecenie należy wywołać z osobnego terminala.
