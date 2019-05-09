@@ -12,12 +12,12 @@ Węzeł został stworzony w języku Python. Jest on analogicznym do węzła NONK
 ![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/kdlpol.png)
 ## Instrukcja uruchomienia systemu
 Aby uruchomić systemy opisujące roboty należy w oknie terminala wprowadzić następujące polecenia:
-### Henio-robot.urdf
+### NONKDL_DKIN.py
     roslaunch lab2 display.urdf
-![](https://raw.githubusercontent.com/pw-eiti-anro-19l/anro-hanas_tuzimek/master/56618773_313088462694756_5007455035571830784_n(1).png)
-### Henio-robot-still.urdf
+![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/kdl.png)
+### KDL_DKIN.py
     roslaunch lab2 dis.urdf
-![](https://raw.githubusercontent.com/pw-eiti-anro-19l/anro-hanas_tuzimek/master/56795643_2163847703697100_2645894845851238400_n.png)
+![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/kdl.png)
 
 ## Schematy połączeń węzłów
 ![](https://raw.githubusercontent.com/pw-eiti-anro-19l/anro-hanas_tuzimek/master/56456150_851510965192544_5667668191313133568_n.png)
