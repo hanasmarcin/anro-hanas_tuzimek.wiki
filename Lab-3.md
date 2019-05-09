@@ -18,7 +18,7 @@ Węzeł otrzymuje z tematu joint_state_publisher wiadomości typu sensor_msgs, a
 ## Instrukcja uruchomienia systemu
 Aby uruchomić systemy opisujące roboty należy w oknie terminala wprowadzić następujące polecenia:
 ### NONKDL_DKIN.py
-    roslaunch lab2 display.launch
+    roslaunch lab2 displaynkdl.launch
 ![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/nkdl.png)
 ### KDL_DKIN.py
     roslaunch lab2 displaykdl.launch
