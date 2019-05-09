@@ -36,8 +36,6 @@ W celu sprawdzenia poprawności systemu przetestowaliśmy rozwiązanie w program
 
 ![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/test.png)
 
-Testy uzupełniamy wydrukami położenia w przestrzenie konfiguracyjnej i operacyjnej. Testy te tradycyjnie należy zamieścić w dokumentacji. ????????????????????????????????????????
-
 W celu sprawdzenia poprawności osiągania zadanej pozycji sprawdzaliśmy pozycję poszczczególnych węzłach zapisywaną na wykresie poniżej, dzięki poleceniu rqt_plot.
 
 ![](https://raw.githubusercontent.com/pw-eiti-anro-19l/anro-hanas_tuzimek/master/polozenie1.png)
