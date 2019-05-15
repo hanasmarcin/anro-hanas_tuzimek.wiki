@@ -7,6 +7,7 @@ Węzeł został stworzony w języku Python, interpoluje trajektorie w przestrzen
 #### SCHEMAT POŁĄCZEŃ
 ![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/nonkdlpol.png)
 
+!!!!!!!!tu jakieś głupoty o tych połączniach!!!!!!!!
 Węzeł otrzymuje z tematu joint_state_publisher wiadomości typu sensor_msgs, a publikuje na temacie n_k_axes wiadomości typu geometry_msgs.
 ### oint
 Węzeł został stworzony w języku Python. Jest on analogicznym do węzła NONKDL_DKIN, różnica polega na tym, że w tym wypadku kożystamy z KDL. Otrzymuje on położenie zadane stawów z węzła joint_state_publisher. Następnie rozwiązuje prostą kinematykę manipulatora z użyciem KDL. Rezultat, czyli pozycje końcówki, publikuje na temacie k_axes, a następnie jest on wizualizowany w programie RVIZ.
