@@ -13,6 +13,7 @@ Węzeł został stworzony w języku Python. Jest on analogicznym do węzła NONK
 #### SCHEMAT POŁĄCZEŃ
 ![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/kdlpol.png)
 
+!!!!!!!!tu jakieś głupoty o tych połączniach!!!!!!!!
 Węzeł otrzymuje z tematu joint_state_publisher wiadomości typu sensor_msgs, a publikuje na temacie k_axes wiadomości typu geometry_msgs.
 
 ## Instrukcja uruchomienia systemu
