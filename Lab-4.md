@@ -7,13 +7,13 @@ Węzeł został stworzony w języku Python, interpoluje trajektorie w przestrzen
 #### SCHEMAT POŁĄCZEŃ
 ![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/jint1.png)
 Węzeł /int_srv wywołuje usługę (zdalną procedurę). Po otrzymaniu poprawnego rozkazu węzeł jint publikuje kolejne położenie uzyskane z interpolacji ruchu na topiku i przesyła je do węzła robot_state_publiher.
+
 ### oint
 Węzeł został stworzony w języku Python. Jest on analogicznym do węzła jint. Generuje, poprzez interpolację, pozycje pewnego układu w przestrzeni operacyjnej (Kartezjańskiej), jednak w tym przypadku przemieszczany układ nie jest w żaden sposób związany z robotem, nie jest w szczególności jego końcówką. Rozkaz dla węzła oint jest przesyłany w service oint_control_srv z konsoli. Następnie działanie systemu wizualizowane jest w programie RVIZ.
 #### SCHEMAT POŁĄCZEŃ
 ![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/kdlpol.png)
 
-!!!!!!!!tu jakieś głupoty o tych połączniach!!!!!!!!
-Węzeł otrzymuje z tematu joint_state_publisher wiadomości typu sensor_msgs, a publikuje na temacie k_axes wiadomości typu geometry_msgs.
+Rozkaz dla węzła oint jest przesyłany w service oint_control_srv z konsoli. Po otrzymaniu poprawnego rozkazu węzeł oint publikuje kolejne położenie uzyskane z interpolacji ruchu na topiku i przesyła je do węzła robot_state_publiher. Wiadomość wysyłana do RVIZ jest typu PoseStamped z pakietu geometry_msgs.
 
 ## Instrukcja uruchomienia systemu
 Aby uruchomić systemy opisujące roboty należy w oknie terminala wprowadzić następujące polecenia. Kolejne polecenia należy wywołać z osobnych terminali.
@@ -25,8 +25,6 @@ Aby uruchomić systemy opisujące roboty należy w oknie terminala wprowadzić n
 ### oint
     roslaunch lab2 displaykdl.launch
     python KDL_DKIN.py
-
-
 
 ![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/kdl.png)
 
