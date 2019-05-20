@@ -3,14 +3,14 @@
 Celem zadania było rozwinięcie systemu z poprzedniego laboratorium, rozszerzając istniejący już pakiet. Modyfikacja polegała na stworzeniu węzła jint, który interpoluje trajektorię w przestrzeni konfiguracyjnej oraz analogiczny węzeł oint, który generuje, poprzez interpolację, pozycje pewnego układu w przestrzeni operacyjnej (Kartezjańskiej). Dodatkowo należało zwizualizować działanie systemu w RVIZ, nanosząc na scenę przykładową trajektorię, po której poruszał się robot.
 ## Opis systemu
 ### jint
-Węzeł został stworzony w języku Python, interpoluje trajektorie w przestrzeni konfiguracyjnej. Węzeł jint obsługuje zdalnie wywoływaną procedurę, dla której został utworzony dedykowany service jint_control_srv określający struktury wykorzystywane do komunikacji. Węzeł przyjmuje położenia zadane stawów oraz czas ruchu. W odpowiedzi na rozkaz węzeł określa status interpolacji, który może być odesłany po jej poprawnym zakończeniu, albo zaraz po otrzymaniu rozkazu w przypadku, w którym interpolacja nie była możliwa. Po otrzymaniu poprawnego rozkazu węzeł jint publikuje kolejne położenie uzyskane z interpolacji ruchu na topiku i przesyła je do węzła robot_state_publiher.
+Węzeł został stworzony w języku Python, interpoluje trajektorie w przestrzeni konfiguracyjnej. Węzeł jint obsługuje zdalnie wywoływaną procedurę, dla której został utworzony dedykowany service jint_control_srv określający struktury wykorzystywane do komunikacji. Węzeł przyjmuje położenia zadane stawów oraz czas ruchu. W odpowiedzi na rozkaz węzeł określa status interpolacji, który może być odesłany po jej poprawnym zakończeniu, albo zaraz po otrzymaniu rozkazu w przypadku, w którym interpolacja nie była możliwa. Po otrzymaniu poprawnego rozkazu węzeł jint publikuje kolejne położenie uzyskane z interpolacji ruchu na topiku i przesyła je do węzła robot_state_publiher. Następnie działanie systemu wizualizowane jest w programie RVIZ.
 #### SCHEMAT POŁĄCZEŃ
 ![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/nonkdlpol.png)
 
 !!!!!!!!tu jakieś głupoty o tych połączniach!!!!!!!!
 Węzeł otrzymuje z tematu joint_state_publisher wiadomości typu sensor_msgs, a publikuje na temacie n_k_axes wiadomości typu geometry_msgs.
 ### oint
-Węzeł został stworzony w języku Python. Jest on analogicznym do węzła NONKDL_DKIN, różnica polega na tym, że w tym wypadku kożystamy z KDL. Otrzymuje on położenie zadane stawów z węzła joint_state_publisher. Następnie rozwiązuje prostą kinematykę manipulatora z użyciem KDL. Rezultat, czyli pozycje końcówki, publikuje na temacie k_axes, a następnie jest on wizualizowany w programie RVIZ.
+Węzeł został stworzony w języku Python. Jest on analogicznym do węzła jint. Generuje, poprzez interpolację, pozycje pewnego układu w przestrzeni operacyjnej (Kartezjańskiej), jednak w tym przypadku przemieszczany układ nie jest w żaden sposób związany z robotem, nie jest w szczególności jego końcówką. Rozkaz dla węzła oint jest przesyłany w service oint_control_srv z konsoli. Następnie działanie systemu wizualizowane jest w programie RVIZ.
 #### SCHEMAT POŁĄCZEŃ
 ![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/kdlpol.png)
 
