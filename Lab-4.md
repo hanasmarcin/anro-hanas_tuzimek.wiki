@@ -32,4 +32,4 @@ Aby uruchomić systemy opisujące roboty należy w oknie terminala wprowadzić n
 
 W celu sprawdzenia poprawności osiągania zadanej pozycji, w obydwu przypadkch, sprawdzaliśmy czy pozycja zadawana z obu węzłów jest poprawna, dzięki poleceniu rqt_plot. W szczególności sprawdzona została ciągłość przebiegów wyjść interpolatorów trajektorii. Mogliśmy zaobserwować, że system działał poprawnie. Dla różnych parametrów wejściowych, różnych pozycji końcowych i czasu, robot lub układ odpowiednio zajmował swoje położenie oraz ruch trwał zadaną ilość czasu. Ciągłość przebiegów wyjść interpolatorów trajektorii była zachowana. Poprawne wyniki działania systemu mogliśmy zaobserwować w programie RVIZ oraz rqt_plot.
 
-![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/wykres.png)
+![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/oint3.png)
