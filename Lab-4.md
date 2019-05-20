@@ -19,7 +19,7 @@ Rozkaz dla węzła oint jest przesyłany w service oint_control_srv z konsoli. P
 Aby uruchomić systemy opisujące roboty należy w oknie terminala wprowadzić następujące polecenia. Kolejne polecenia należy wywołać z osobnych terminali.
 ### jint
     roslaunch lab2 displayjint.launch
-    rosrun lab2 jintontrol_srv.py
+    rosrun lab2 jint_control_srv.py
     rosservice call /jint_control_srv 2 2 2 30
 ![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/jint2.png)
 ### oint
