@@ -18,15 +18,17 @@ Węzeł został stworzony w języku Python. Jest on analogicznym do węzła jint
 Węzeł otrzymuje z tematu joint_state_publisher wiadomości typu sensor_msgs, a publikuje na temacie k_axes wiadomości typu geometry_msgs.
 
 ## Instrukcja uruchomienia systemu
-Aby uruchomić systemy opisujące roboty należy w oknie terminala wprowadzić następujące polecenia:
-### NONKDL_DKIN.py
-    roslaunch lab2 displaynkdl.launch
+Aby uruchomić systemy opisujące roboty należy w oknie terminala wprowadzić następujące polecenia. Kolejne polecenia należy wywołać z osobnych terminali.
+### jint
+    roslaunch lab2 displayjint.launch
+    rosrun lab2 jintontrol_srv.py
+    rosservice call /jint_control_srv 2 2 2 30
 ![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/nkdl.png)
-### KDL_DKIN.py
+### oint
     roslaunch lab2 displaykdl.launch
     python KDL_DKIN.py
 
-Polecenia należy wywołać z osobnych terminali.
+
 
 ![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/kdl.png)
 
