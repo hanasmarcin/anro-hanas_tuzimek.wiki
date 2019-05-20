@@ -32,8 +32,6 @@ Polecenia należy wywołać z osobnych terminali.
 
 ## Testy
 
-W celu sprawdzenia poprawności systemu przetestowaliśmy rozwiązanie w programie RVIZ.  Sprawdziliśmy zgodność pozycji końcówki manipulatora z poszczególnymi węzłami, odczytując pozycje w programie RVIZ. System poprawnie odczytywał wartości z tableli D-H oraz robot poprawnie zajmował pozycję z określonych przez nas zakresów ruchu w poszczególnych węzłach. Zmiany ich wartości odbywały się poprzez zadawanie różnych wartości odpowiednimi suwakami. Podczas testów mogliśmy zaobserwować, że układy współrzędnych związane z końcówką były zgodne co do położenia i orientacji. Świadczy to o poprawnym działaniu tego systemu.
-
 ![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/test.png)
 
 W celu sprawdzenia poprawności osiągania zadanej pozycji, w obydwu przypadkch, sprawdzaliśmy czy pozycja zadawana z obu węzłów jest poprawna, dzięki poleceniu rqt_plot. W szczególności sprawdzona została ciągłość przebiegów wyjść interpolatorów trajektorii. Mogliśmy zaobserwować, że system działał poprawnie. Dla różnych parametrów wejściowych, różnych pozycji końcowych i czasu, robot lub układ odpowiednio zajmował swoje położenie oraz ruch trwał zadaną ilość czasu. Ciągłość przebiegów wyjść interpolatorów trajektorii była zachowana. Poprawne wyniki działania systemu mogliśmy zaobserwować w programie RVIZ oraz rqt_plot.
