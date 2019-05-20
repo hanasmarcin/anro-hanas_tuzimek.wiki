@@ -20,12 +20,12 @@ Aby uruchomić systemy opisujące roboty należy w oknie terminala wprowadzić n
 ### jint
     roslaunch lab2 displayjint.launch
     rosrun lab2 jint_control_srv.py
-    rosservice call /jint_control_srv 2 2 2 30
+    rosservice call /jint_control_srv 2 2 0.7 30
 ![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/jint2.png)
 ### oint
-    roslaunch lab2 displaykdl.launch
-    python KDL_DKIN.py
-
+    roslaunch lab2 displayoint.launch
+    rosrun lab2 oint.py
+    rosservice call /oint_control_srv 2 2 0.7 30
 ![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/kdl.png)
 
 ## Testy
