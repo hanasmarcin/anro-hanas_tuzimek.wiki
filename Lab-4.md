@@ -5,7 +5,7 @@ Celem zadania było rozwinięcie systemu z poprzedniego laboratorium, rozszerzaj
 ### jint
 Węzeł został stworzony w języku Python, interpoluje trajektorie w przestrzeni konfiguracyjnej. Węzeł jint obsługuje zdalnie wywoływaną procedurę, dla której został utworzony dedykowany service jint_control_srv określający struktury wykorzystywane do komunikacji. Węzeł przyjmuje położenia zadane stawów oraz czas ruchu. W odpowiedzi na rozkaz węzeł określa status interpolacji, który może być odesłany po jej poprawnym zakończeniu, albo zaraz po otrzymaniu rozkazu w przypadku, w którym interpolacja nie była możliwa. Po otrzymaniu poprawnego rozkazu węzeł jint publikuje kolejne położenie uzyskane z interpolacji ruchu na topiku i przesyła je do węzła robot_state_publiher. Następnie działanie systemu wizualizowane jest w programie RVIZ.
 #### SCHEMAT POŁĄCZEŃ
-![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/nonkdlpol.png)
+![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/jint1.png)
 
 !!!!!!!!tu jakieś głupoty o tych połączniach!!!!!!!!
 Węzeł otrzymuje z tematu joint_state_publisher wiadomości typu sensor_msgs, a publikuje na temacie n_k_axes wiadomości typu geometry_msgs.
