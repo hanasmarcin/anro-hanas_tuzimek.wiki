@@ -25,4 +25,6 @@ Uwaga: W ostatnim poleceniu parametr określa trajektorię ruchu końcówki, 0 -
 
 W celu sprawdzenia poprawności osiągania zadanej pozycji porównaliśmy w RVIZ, dwie pozycje, wyznaczoną przez węzeł interpolacji trajektorii w przestrzeni operacyjnej oraz pochodzącą z robot_state_publisher. W tym celu wysyłaliśmy szereg rozkazów dla węzła interpolacji trajektorii w przestrzeni operacyjnej sprawdzając poprawność wykonania zadania. Przetestowaliśmy również uch końcówki po prostokącie i elipsie. Trajektoria zostawiała po sobie ślad, co możemy zobaczyć na poniższych rysunkach. Mogliśmy zaobserwować, że system działał poprawnie. Końcówka zajmowała odpowiednie położenia, a po śladzie trajektorji widzieliśmy, że ruch po prostokącie i elipsie odbywał się prawidłowo. Poprawne wyniki działania systemu mogliśmy zaobserwować w programie RVIZ oraz rqt_plot.
 ![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/kwadrat.png)
+![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/plot2.png)
 ![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/elipsa.png)
+![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/plot1.png)
