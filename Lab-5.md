@@ -6,10 +6,8 @@ Celem zadania było rozwinięcie systemu z poprzedniego laboratorium, rozszerzaj
 ### IKIN
 Węzeł został stworzony w języku Python, rozwiązuje on kinematykę odwrotną manipulatora, na którym dotychczas pracowaliśmy. Algorytm rozwiązujący kinematykę odwrotną jest algorytmem analitycznym bez użycia numerycznych algorytmów KDL. Węzeł nie uwzględnia orientacji końcówki przy wyznaczaniu położenia stawów. Interesuje nas tylko osiąganie zadanego położenia (translacji). Węzeł korzysta z parametrów zdefiniowanych w rosparam. Rozkazy dla węzła pochodzą z węzła interpolacji trajektorii w przestrzeni operacyjnej. Wyznaczone położenie stawów przesyłane jest do robot_state_publisher, w przypadku gdy położenia nie jest możliwe, węzeł IKIN nie publikuje nowej pozycji zadanej tylko sygnalizuje błąd.
 
-
- interpoluje trajektorie w przestrzeni konfiguracyjnej. Węzeł jint obsługuje zdalnie wywoływaną procedurę, dla której został utworzony dedykowany service jint_control_srv określający struktury wykorzystywane do komunikacji. Węzeł przyjmuje położenia zadane stawów oraz czas ruchu. W odpowiedzi na rozkaz węzeł określa status interpolacji, który może być odesłany po jej poprawnym zakończeniu, albo zaraz po otrzymaniu rozkazu w przypadku, w którym interpolacja nie była możliwa. Po otrzymaniu poprawnego rozkazu węzeł jint publikuje kolejne położenie uzyskane z interpolacji ruchu na topicu i przesyła je do węzła robot_state_publisher. Następnie działanie systemu wizualizowane jest w programie RVIZ.
 #### SCHEMAT POŁĄCZEŃ
-![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/jint.1.png)
+![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/pol.png)
 Rozkazy dla węzła IKIN mają pochodzić z węzła interpolacji trajektorii w przestrzeni operacyjnej, a wyznaczone położenie stawów przesyłane są do robot_state_publisher.
 
 ## Instrukcja uruchomienia systemu
@@ -25,10 +23,10 @@ Uwaga: W ostatnim poleceniu parametr określa trajektorię ruchu końcówki, 0 -
     roslaunch lab2 displayoint.launch
     rosrun lab2 oint.py
     rosservice call /oint_control_srv 2 2 0.7 30
-![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/oint2.png)
+![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/kwadrat.png)
 
 ## Testy
 
-W celu sprawdzenia poprawności osiągania zadanej pozycji, w obydwu przypadkch, sprawdzaliśmy czy pozycja zadawana z obu węzłów jest poprawna, dzięki poleceniu rqt_plot. W szczególności sprawdzona została ciągłość przebiegów wyjść interpolatorów trajektorii. Mogliśmy zaobserwować, że system działał poprawnie. Dla różnych parametrów wejściowych, różnych pozycji końcowych i czasu, robot lub układ odpowiednio zajmował swoje położenie oraz ruch trwał zadaną ilość czasu. Ciągłość przebiegów wyjść interpolatorów trajektorii była zachowana. Poprawne wyniki działania systemu mogliśmy zaobserwować w programie RVIZ oraz rqt_plot.
-![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/jint3.png)
-![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/oint3.png)
+W celu sprawdzenia poprawności osiągania zadanej pozycji porównaliśmy w RVIZ, dwie pozycje, wyznaczoną przez węzeł interpolacji trajektorii w przestrzeni operacyjnej oraz pochodzącą z robot_state_publisher. W tym celu wysyłaliśmy szereg rozkazów dla węzła interpolacji trajektorii w przestrzeni operacyjnej sprawdzając poprawność wykonania zadania. Przetestowaliśmy również uch końcówki po prostokącie i elipsie. Trajektoria zostawiała po sobie ślad, co możemy zobaczyć na poniższych rysunkach. Mogliśmy zaobserwować, że system działał poprawnie. Końcówka zajmowała odpowiednie położenia, a po śladzie trajektorji widzieliśmy, że ruch po prostokącie i elipsie odbywał się prawidłowo. Poprawne wyniki działania systemu mogliśmy zaobserwować w programie RVIZ oraz rqt_plot.
+![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/kwadrat.png)
+![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/elipsa.png)
