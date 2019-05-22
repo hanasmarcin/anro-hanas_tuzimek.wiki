@@ -18,11 +18,7 @@ Aby uruchomić systemy opisujące roboty należy w oknie terminala wprowadzić n
     rosrun l2 ikin.py
     rosrun lab2 ikin_client.py 0
 Uwaga: W ostatnim poleceniu parametr określa trajektorię ruchu końcówki, 0 - trajektoria jest prostokątem, 1 - trajektoria jest elipsą.
-![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/jint2.png)
-### oint
-    roslaunch lab2 displayoint.launch
-    rosrun lab2 oint.py
-    rosservice call /oint_control_srv 2 2 0.7 30
+
 ![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/kwadrat.png)
 
 ## Testy
