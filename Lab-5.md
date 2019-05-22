@@ -22,10 +22,11 @@ u i przesyła je do węzła robot_state_publisher. Wiadomość wysyłana do RVIZ
 
 ## Instrukcja uruchomienia systemu
 Aby uruchomić systemy opisujące roboty należy w oknie terminala wprowadzić następujące polecenia. Kolejne polecenia należy wywołać z osobnych terminali.
-### jint
-    roslaunch lab2 displayjint.launch
-    rosrun lab2 jint_control_srv.py
-    rosservice call /jint_control_srv 2 2 0.7 30
+### IKIN
+    roslaunch lab2 displayikin.launch
+    rosrun lab2 oint.py
+    rosrun l2 ikin.py
+    rosrun lab2 ikin_client.py 0
 ![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/jint2.png)
 ### oint
     roslaunch lab2 displayoint.launch
