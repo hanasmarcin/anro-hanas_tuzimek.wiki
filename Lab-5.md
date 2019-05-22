@@ -15,7 +15,7 @@ Aby uruchomić systemy opisujące roboty należy w oknie terminala wprowadzić n
 ### IKIN
     roslaunch lab2 displayikin.launch
     rosrun lab2 oint.py
-    rosrun l2 ikin.py
+    rosrun lab2 ikin.py
     rosrun lab2 ikin_client.py 0
 Uwaga: W ostatnim poleceniu parametr określa trajektorię ruchu końcówki, 0 - trajektoria jest prostokątem, 1 - trajektoria jest elipsą.
 
