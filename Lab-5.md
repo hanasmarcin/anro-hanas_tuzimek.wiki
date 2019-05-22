@@ -4,21 +4,13 @@ Celem zadania było rozwinięcie systemu z poprzedniego laboratorium, rozszerzaj
 
 ## Opis systemu
 ### IKIN
-Węzeł został stworzony w języku Python, rozwiązuje on kinematykę odwrotną manipulatora, na którym dotychczas pracowaliśmy. Algorytm rozwiązujący kinematykę odwrotną jest algorytmem analitycznym bez użycia numerycznych algorytmów KDL. Węzeł nie uwzględnia orientacji końcówki przy wyznaczaniu położenia stawów. Interesuje nas tylko osiąganie zadanego położenia (translacji).
+Węzeł został stworzony w języku Python, rozwiązuje on kinematykę odwrotną manipulatora, na którym dotychczas pracowaliśmy. Algorytm rozwiązujący kinematykę odwrotną jest algorytmem analitycznym bez użycia numerycznych algorytmów KDL. Węzeł nie uwzględnia orientacji końcówki przy wyznaczaniu położenia stawów. Interesuje nas tylko osiąganie zadanego położenia (translacji). Węzeł korzysta z parametrów zdefiniowanych w rosparam. Rozkazy dla węzła pochodzą z węzła interpolacji trajektorii w przestrzeni operacyjnej. Wyznaczone położenie stawów przesyłane jest do robot_state_publisher, w przypadku gdy położenia nie jest możliwe, węzeł IKIN nie publikuje nowej pozycji zadanej tylko sygnalizuje błąd.
 
 
  interpoluje trajektorie w przestrzeni konfiguracyjnej. Węzeł jint obsługuje zdalnie wywoływaną procedurę, dla której został utworzony dedykowany service jint_control_srv określający struktury wykorzystywane do komunikacji. Węzeł przyjmuje położenia zadane stawów oraz czas ruchu. W odpowiedzi na rozkaz węzeł określa status interpolacji, który może być odesłany po jej poprawnym zakończeniu, albo zaraz po otrzymaniu rozkazu w przypadku, w którym interpolacja nie była możliwa. Po otrzymaniu poprawnego rozkazu węzeł jint publikuje kolejne położenie uzyskane z interpolacji ruchu na topicu i przesyła je do węzła robot_state_publisher. Następnie działanie systemu wizualizowane jest w programie RVIZ.
 #### SCHEMAT POŁĄCZEŃ
 ![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/jint.1.png)
-Węzeł /int_srv wywołuje usługę (zdalną procedurę). Po otrzymaniu poprawnego rozkazu węzeł jint publikuje kolejne położenie uzyskane z interpolacji ruchu na topicu i przesyła je do węzła robot_state_publisher.
-
-### oint
-Węzeł został stworzony w języku Python. Jest on analogicznym do węzła jint. Generuje, poprzez interpolację, pozycje pewnego układu w przestrzeni operacyjnej (Kartezjańskiej), jednak w tym przypadku przemieszczany układ nie jest w żaden sposób związany z robotem, nie jest w szczególności jego końcówką. Rozkaz dla węzła oint jest przesyłany w service oint_control_srv z konsoli. Następnie działanie systemu wizualizowane jest w programie RVIZ.
-#### SCHEMAT POŁĄCZEŃ
-![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/oint1.png)
-
-Rozkaz dla węzła oint jest przesyłany w service oint_control_srv z konsoli. Po otrzymaniu poprawnego rozkazu węzeł oint publikuje kolejne położenie uzyskane z interpolacji ruchu na topic
-u i przesyła je do węzła robot_state_publisher. Wiadomość wysyłana do RVIZ jest typu PoseStamped z pakietu geometry_msgs.
+Rozkazy dla węzła IKIN mają pochodzić z węzła interpolacji trajektorii w przestrzeni operacyjnej, a wyznaczone położenie stawów przesyłane są do robot_state_publisher.
 
 ## Instrukcja uruchomienia systemu
 Aby uruchomić systemy opisujące roboty należy w oknie terminala wprowadzić następujące polecenia. Kolejne polecenia należy wywołać z osobnych terminali.
@@ -27,6 +19,7 @@ Aby uruchomić systemy opisujące roboty należy w oknie terminala wprowadzić n
     rosrun lab2 oint.py
     rosrun l2 ikin.py
     rosrun lab2 ikin_client.py 0
+Uwaga: W ostatnim poleceniu parametr określa trajektorię ruchu końcówki, 0 - trajektoria jest prostokątem, 1 - trajektoria jest elipsą.
 ![](https://github.com/pw-eiti-anro-19l/anro-hanas_tuzimek/blob/master/jint2.png)
 ### oint
     roslaunch lab2 displayoint.launch
